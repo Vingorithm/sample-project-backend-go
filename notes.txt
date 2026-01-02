@@ -1,0 +1,14 @@
+Alur dari backend MVC go lang
+Cara run -> go run main.go (mirip express js)
+
+HTTP Request
+   ↓
+Routes
+   ↓
+Controller
+   ↓
+Service
+   ↓
+Repository
+   ↓
+Response
